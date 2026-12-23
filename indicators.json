@@ -1,62 +1,6 @@
 [
   {
     "goal": {
-      "id": " 11",
-      "title": "global_goals. 11-title",
-      "indicators": [
-        
-        {
-          "id": " 11-5-2",
-          "title": "global_indicators. 11-5-2-title",
-          "description": "",
-          "keywords": "",
-          "href": "/ods-cantabria/ 11-5-2",
-          "status": "complete"
-        }]
-    }
-  },
-  {
-    "goal": {
-      "id": " 12",
-      "title": "global_goals. 12-title",
-      "indicators": [
-        
-        {
-          "id": " 12-5-1",
-          "title": "global_indicators. 12-5-1-title",
-          "description": "",
-          "keywords": "",
-          "href": "/ods-cantabria/ 12-5-1",
-          "status": "complete"
-        },
-        {
-          "id": " 12-a-1",
-          "title": "global_indicators. 12-a-1-title",
-          "description": "",
-          "keywords": "",
-          "href": "/ods-cantabria/ 12-a-1",
-          "status": "complete"
-        }]
-    }
-  },
-  {
-    "goal": {
-      "id": " 17",
-      "title": "global_goals. 17-title",
-      "indicators": [
-        
-        {
-          "id": " 17-13-1",
-          "title": "global_indicators. 17-13-1-title",
-          "description": "",
-          "keywords": "",
-          "href": "/ods-cantabria/ 17-13-1",
-          "status": "complete"
-        }]
-    }
-  },
-  {
-    "goal": {
       "id": "1",
       "title": "Poner fin a la pobreza en todas sus formas y en todo el mundo",
       "indicators": [
@@ -91,14 +35,6 @@
           "description": "",
           "keywords": "",
           "href": "/ods-cantabria/1-4-1",
-          "status": "complete"
-        },
-        {
-          "id": "1-5-1",
-          "title": "Número de personas muertas, desaparecidas y afectadas directamente atribuido a desastres por cada 100.000 habitantes",
-          "description": "",
-          "keywords": "",
-          "href": "/ods-cantabria/1-5-1",
           "status": "complete"
         },
         {
@@ -814,11 +750,11 @@
           "status": "complete"
         },
         {
-          "id": "11-5-1",
-          "title": "Número de personas muertas, desaparecidas y afectadas directamente atribuido a desastres por cada 100.000 personas",
+          "id": "11-5-2",
+          "title": "Pérdidas económicas directas en relación con el PIB mundial, daños en la infraestructura esencial y número de interrupciones de los servicios básicos atribuidos a desastres",
           "description": "",
           "keywords": "",
-          "href": "/ods-cantabria/11-5-1",
+          "href": "/ods-cantabria/11-5-2",
           "status": "complete"
         },
         {
@@ -883,6 +819,14 @@
           "description": "",
           "keywords": "",
           "href": "/ods-cantabria/12-5-1",
+          "status": "complete"
+        },
+        {
+          "id": "12-a-1",
+          "title": "Cantidad de apoyo en materia de investigación y desarrollo prestado a los países en desarrollo para el consumo y la producción sostenibles y las tecnologías ecológicamente racionales",
+          "description": "",
+          "keywords": "",
+          "href": "/ods-cantabria/12-a-1",
           "status": "complete"
         }]
     }
